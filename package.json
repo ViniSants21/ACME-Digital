@@ -1,0 +1,21 @@
+{
+  "name": "acme-digital-testes",
+  "version": "1.0.0",
+  "description": "Testes automatizados (Selenium WebDriver) para o sistema de Login e Cadastro da ACME Digital.",
+  "main": "tests/testeAutomatizado.js",
+  "scripts": {
+    "test": "node tests/testeAutomatizado.js"
+  },
+  "keywords": [
+    "selenium",
+    "testes",
+    "acme-digital",
+    "login",
+    "cadastro"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.23.0"
+  }
+}

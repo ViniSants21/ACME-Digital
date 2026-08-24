@@ -1,0 +1,148 @@
+{
+  "total": 20,
+  "passou": 18,
+  "falhou": 2,
+  "executado_em": "2026-08-24T12:10:08.522Z",
+  "testes": [
+    {
+      "nome": "Login correto",
+      "status": "PASS",
+      "mensagem": "Login efetuado e redirecionado para dashboard.php.",
+      "screenshot": "01_login_correto.png",
+      "duracao_ms": 2210
+    },
+    {
+      "nome": "Senha incorreta",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Credenciais inválidas.\"",
+      "screenshot": "02_senha_incorreta.png",
+      "duracao_ms": 756
+    },
+    {
+      "nome": "Email inexistente",
+      "status": "FAIL",
+      "mensagem": "Erro inesperado durante o teste: O elemento #mensagem apareceu, mas nunca recebeu texto.\nWait timed out after 8211ms",
+      "screenshot": "03_email_inexistente.png",
+      "duracao_ms": 8611
+    },
+    {
+      "nome": "Login - Email vazio",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "04_login_email_vazio.png",
+      "duracao_ms": 623
+    },
+    {
+      "nome": "Login - Senha vazia",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "05_login_senha_vazia.png",
+      "duracao_ms": 628
+    },
+    {
+      "nome": "Login - Email e senha vazios",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "06_login_ambos_vazios.png",
+      "duracao_ms": 611
+    },
+    {
+      "nome": "Login - Tentativa de XSS",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Input inválido.\"",
+      "screenshot": "07_login_xss.png",
+      "duracao_ms": 618
+    },
+    {
+      "nome": "Login - Tentativa de SQL Injection",
+      "status": "PASS",
+      "mensagem": "URL: http://localhost/ACME-Digital/login.php | Mensagem exibida: \"Credenciais inválidas.\"",
+      "screenshot": "08_login_sql_injection.png",
+      "duracao_ms": 607
+    },
+    {
+      "nome": "Acesso direto ao dashboard sem login",
+      "status": "PASS",
+      "mensagem": "Acesso negado corretamente; redirecionado para login.php.",
+      "screenshot": "09_dashboard_sem_login.png",
+      "duracao_ms": 253
+    },
+    {
+      "nome": "Logout",
+      "status": "PASS",
+      "mensagem": "Logout efetuado e sessão destruída (dashboard bloqueado após logout).",
+      "screenshot": "10_logout.png",
+      "duracao_ms": 1687
+    },
+    {
+      "nome": "Cadastro correto",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Cadastro realizado com sucesso!\"",
+      "screenshot": "11_cadastro_correto.png",
+      "duracao_ms": 773
+    },
+    {
+      "nome": "Cadastro - Nome vazio",
+      "status": "FAIL",
+      "mensagem": "Erro inesperado durante o teste: O elemento #mensagem apareceu, mas nunca recebeu texto.\nWait timed out after 8001ms",
+      "screenshot": "12_cadastro_nome_vazio.png",
+      "duracao_ms": 8533
+    },
+    {
+      "nome": "Cadastro - Email vazio",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "13_cadastro_email_vazio.png",
+      "duracao_ms": 784
+    },
+    {
+      "nome": "Cadastro - Senha vazia",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "14_cadastro_senha_vazia.png",
+      "duracao_ms": 572
+    },
+    {
+      "nome": "Cadastro - Confirmação de senha vazia",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Preencha todos os campos.\"",
+      "screenshot": "15_cadastro_confirmar_vazio.png",
+      "duracao_ms": 855
+    },
+    {
+      "nome": "Cadastro - Senhas diferentes",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"As senhas não coincidem.\"",
+      "screenshot": "16_cadastro_senhas_diferentes.png",
+      "duracao_ms": 757
+    },
+    {
+      "nome": "Cadastro - Email inválido",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Informe um email válido.\"",
+      "screenshot": "17_cadastro_email_invalido.png",
+      "duracao_ms": 613
+    },
+    {
+      "nome": "Cadastro - Email já cadastrado",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Este email já está cadastrado.\"",
+      "screenshot": "18_cadastro_email_duplicado.png",
+      "duracao_ms": 698
+    },
+    {
+      "nome": "Cadastro - Tentativa de XSS",
+      "status": "PASS",
+      "mensagem": "Mensagem exibida: \"Input inválido.\"",
+      "screenshot": "19_cadastro_xss.png",
+      "duracao_ms": 810
+    },
+    {
+      "nome": "Cadastro - Tentativa de SQL Injection",
+      "status": "PASS",
+      "mensagem": "Mensagem do cadastro: \"Cadastro realizado com sucesso!\" | Tabela usuarios intacta: true",
+      "screenshot": "20_cadastro_sql_injection.png",
+      "duracao_ms": 2143
+    }
+  ]
+}
